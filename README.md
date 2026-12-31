@@ -1,3 +1,5 @@
+[![Python Tests](https://github.com/JBTAO20/Gordon-AI-Trading-System/actions/workflows/tests.yml/badge.svg)](https://github.com/JBTAO20/Gordon-AI-Trading-System/actions/workflows/tests.yml)
+
 # Gordon
 
 **AI-assisted algorithmic trading and automation system**
